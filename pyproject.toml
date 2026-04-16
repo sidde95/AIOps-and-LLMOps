@@ -1,0 +1,18 @@
+[project]
+name = "llmops-and-aiops-bootcamp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain_community",
+    "langchain_groq",
+    "langchain_huggingface",
+    "chromadb",
+    "streamlit",
+    "pandas",
+    "numpy",
+    "python-dotenv",
+    "sentence_transformers",
+]
